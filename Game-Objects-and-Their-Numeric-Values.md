@@ -1,4 +1,4 @@
-### Intro
+### Introduction to our numeric value components
 ---
 In Hazard, game objects with numeric dynamic values could be:  
 1. The number of hazardous objects in a level
@@ -8,7 +8,8 @@ In Hazard, game objects with numeric dynamic values could be:
 
 Since we are dealing with a children's puzzle game and all the values of the above components are highly dependent on one another, I figured it would be difficult to predict the players' performance. Hence, I've come up with a system to determine the numeric values, based on **play tests**.
 
-### 
+### Defining the variables
+---
 
 While playtesting, the following parameters should be tracked:
 
@@ -20,9 +21,12 @@ While playtesting, the following parameters should be tracked:
 
 ![R_i](https://latex.codecogs.com/svg.image?R_i&space;) - Number of rooms the player could interact within level *i*
 
+### The flow - difficulty equation
+---
+
 We could define ![D_i](https://latex.codecogs.com/svg.image?D_i&space;) as the difficulty of level *i* as follows:
 
-![Difficulty equation](https://latex.codecogs.com/svg.image?\frac{H_i}{T_i*R_i}+P_i)
+![Difficulty equation](https://latex.codecogs.com/svg.image?D_i=\frac{H_i}{T_i*R_i}+P_i)
 
 While playtesting, we would like to find the numbers that would help us achieve the following graph:
 
