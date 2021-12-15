@@ -1,5 +1,5 @@
 ### What the player knows?
----
+___
 
 The information that will be available to the player at all times is how much time he has left to complete the level.
 
@@ -11,3 +11,7 @@ The player will not know how many hazardous object he has to interact with to co
 
 At more challenging levels, the player will also not see the minimap.
 
+### Perspective
+___
+
+Since the game is an educational one, I chose to use a first-person perspective. That way, the children can really get a sense of what it's like interacting with hazardous objects.
