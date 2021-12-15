@@ -22,3 +22,8 @@ We could define ![D_i](https://latex.codecogs.com/svg.image?D_i&space;) as the d
 
 ![Difficulty equation](https://latex.codecogs.com/svg.image?\frac{H_i}{T_i*R_i}+P_i)
 
+While playtesting, we would like to find the numbers that would help us achieve the following graph:
+
+![Flow graph](flow.png)
+
+Where ![D_i](https://latex.codecogs.com/svg.image?D_i&space;) is denoted by the Y axis and level *i* is denoted by the X axis.
