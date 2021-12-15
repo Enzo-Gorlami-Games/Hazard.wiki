@@ -4,4 +4,5 @@
 
 ### [Player's Information](Information.md)
 
-### 
+### [Control of the Game](Control.md)
+
