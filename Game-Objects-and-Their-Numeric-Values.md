@@ -1,4 +1,4 @@
-### Game Objects and Their Numeric values
+### Intro
 ---
 In Hazard, game objects with numeric dynamic values could be:  
 1. The number of hazardous objects in a level
@@ -7,6 +7,8 @@ In Hazard, game objects with numeric dynamic values could be:
 4. Number of rooms the player could interact with
 
 Since we are dealing with a children's puzzle game and all the values of the above components are highly dependent on one another, I figured it would be difficult to predict the players' performance. Hence, I've come up with a system to determine the numeric values, based on **play tests**.
+
+### 
 
 While playtesting, the following parameters should be tracked:
 
