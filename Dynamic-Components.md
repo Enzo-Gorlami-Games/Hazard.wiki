@@ -1,5 +1,3 @@
-# Game's Dynamic Components
-
 ### Game Objects and Their Numeric values
 ---
 In Hazard, game objects with numeric dynamic values could be:  
