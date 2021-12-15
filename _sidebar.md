@@ -1,7 +1,7 @@
-## [Gameobject Values](Game-Objects-and-Their-Numeric-Values.md)
+### [Gameobject Values](Game-Objects-and-Their-Numeric-Values.md)
 
-## [Game Lovations](Locations.md)
+### [Game Locations](Locations.md)
 
-## [Player's Information](Information.md)
+### [Player's Information](Information.md)
 
-## 
+### 
